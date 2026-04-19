@@ -1,0 +1,64 @@
+@font-face {
+    font-family: 'Inter regular';
+    
+    src: url('./fonts/Inter-Regular.woff2') format('woff2');
+         
+    font-style: normal;
+    font-weight: 400;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(215, 213, 213);
+    font-family: 'Inter regular';
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.container {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+
+.white-tab {
+    width: 483px;
+    height: 44px;
+    display: flex;
+    gap: 8px;
+}
+
+.transparent-tab {
+    width: 435px;
+    height: 44px;
+    display: flex;
+}
+
+.white-tab__button {
+    padding: 12px;
+    width: 62px;
+    height: 44px;
+    border: none;
+    background-color: white;
+    border-radius: 28px;
+    cursor: pointer;
+    transition: all .3s;
+}
+
+.white-tab__button.active {
+    background-color: #E9E1FF;
+    color: #7949FF;
+}
+
+.transparent-tab__button {
+    padding: 12px;
+    width: 60px;
+    height: 44px;
+}
